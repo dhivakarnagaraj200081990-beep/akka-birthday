@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise for Akka</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1: LOGIN -->
+<section id="loginPage" class="page active">
+    <div class="balloon b1">🎈</div>
+    <div class="balloon b2">🎈</div>
+
+    <div class="login-card">
+        <div class="crown">👑</div>
+
+        <h1>A Special Surprise</h1>
+        <h2>For My Dear Akka ❤️</h2>
+
+        <p>A beautiful surprise is waiting for you!</p>
+        
+        <form id="loginForm">
+            <input id="username" type="text"
+                placeholder="Enter Your Name" required>
+
+            <input id="password" type="password"
+                placeholder="Enter Secret Password" required>
+
+            <button type="submit">
+                🎁 Unlock My Surprise ❤️
+            </button>
+        </form>
+
+        <p id="loginMessage"></p>
+
+        <div class="footer">
+            Because You Are Very Special ❤️
+        </div>
+    </div>
+</section>
+
+
+<!-- PAGE 2: BIRTHDAY -->
+<section id="birthdayPage" class="page">
+    <div class="birthday-content">
+
+        <div class="cake">🎂</div>
+
+        <p>Today Is All About You!</p>
+
+        <h1 class="birthday-title">
+            HAPPY<br>
+            BIRTHDAY
+        </h1>
+
+        <h2>MY DEAR AKKA ❤️</h2>
+
+        <p>You Deserve All The Happiness In The World!</p>
+
+        <button onclick="openUniverse()">
+            Enter Magical Universe ✨
+        </button>
+
+    </div>
+
+    <div id="confetti"></div>
+</section>
+
+
+<!-- PAGE 3: MAGICAL UNIVERSE -->
+<section id="universePage" class="page">
+
+    <h1>✨ Your Magical Universe ✨</h1>
+
+    <p>Six Stars. Six Surprises. One Special Person.</p>
+
+    <div class="universe">
+
+        <button class="star star1"
+            onclick="showStar(1)">⭐<small>1</small></button>
+
+        <button class="star star2"
+            onclick="showStar(2)">⭐<small>2</small></button>
+
+        <button class="star star3"
+            onclick="showStar(3)">⭐<small>3</small></button>
+
+        <button class="star star4"
+            onclick="showStar(4)">⭐<small>4</small></button>
+
+        <button class="star star5"
+            onclick="showStar(5)">⭐<small>5</small></button>
+
+        <button class="star star6"
+            onclick="showStar(6)">⭐<small>6</small></button>
+
+    </div>
+
+    <p class="tap-text">
+        Touch Each Star To Discover Your Surprise ❤️
+    </p>
+
+</section>
+
+
+<!-- PAGE 4: STAR CONTENT -->
+<section id="surprisePage" class="page">
+
+    <div class="surprise-card">
+
+        <div id="starContent"></div>
+
+        <button class="back-button"
+            onclick="backToUniverse()">
+            ← Back To Universe
+        </button>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,458 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Noto Sans Tamil", Arial, sans-serif;
+    background: #16002d;
+    color: white;
+    overflow-x: hidden;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+}
+
+.page.active {
+    display: flex;
+}
+
+/* LOGIN PAGE */
+
+#loginPage {
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(
+        145deg,#9e3100,#ff8c00,#ffd45c,#fff0a0
+    );
+}
+
+.login-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 25px;
+    text-align: center;
+    color: #642500;
+    background: rgba(255,238,195,0.85);
+    border: 2px solid #fff3ae;
+    border-radius: 25px;
+    box-shadow: 0 0 35px #fff2a0;
+    animation: appear 1.5s ease;
+    z-index: 2;
+}
+
+.crown {
+    font-size: 50px;
+}
+
+.login-card h1 {
+    font-size: 32px;
+    margin: 10px;
+}
+
+.login-card h2 {
+    color: #d00075;
+    font-size: 25px;
+    margin: 15px;
+}
+
+.login-card p {
+    margin: 12px 0;
+    line-height: 1.8;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 16px;
+    margin: 10px 0;
+    border: 1px solid #e8b85c;
+    border-radius: 35px;
+    outline: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 35px;
+    color: white;
+    background: linear-gradient(90deg,#e90065,#9500a5);
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff75cd;
+}
+
+.login-card button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.login-card .footer {
+    color: #a33b00;
+    font-style: italic;
+}
+
+#loginMessage {
+    color: #a00045;
+    font-weight: bold;
+}
+
+.balloon {
+    position: absolute;
+    font-size: 65px;
+    animation: float 4s infinite ease-in-out;
+}
+
+.b1 {
+    left: 5%;
+    top: 10%;
+}
+
+.b2 {
+    right: 5%;
+    bottom: 10%;
+    animation-delay: 2s;
+}
+
+
+/* BIRTHDAY PAGE */
+
+#birthdayPage {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    background: radial-gradient(
+        circle,#8e3c9f,#25003d,#080019
+    );
+}
+
+.birthday-content {
+    animation: zoomIn 1.5s ease;
+    z-index: 2;
+}
+
+.cake {
+    font-size: 80px;
+    animation: bounce 1.5s infinite;
+}
+
+.birthday-title {
+    font-size: clamp(42px,8vw,75px);
+    color: #ffdc83;
+    margin: 20px 0;
+    text-shadow: 0 0 20px #ff4dc4;
+    animation: glow 2s infinite alternate;
+}
+
+.birthday-content h2 {
+    color: #ff9bdc;
+    margin: 15px;
+}
+
+.birthday-content p {
+    margin: 15px 0;
+    line-height: 1.8;
+}
+
+
+/* CONFETTI */
+
+.confetti-piece {
+    position: absolute;
+    top: -20px;
+    font-size: 24px;
+    animation: fall 4s linear forwards;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(700deg);
+        opacity: 0;
+    }
+}
+
+
+/* MAGICAL UNIVERSE */
+
+#universePage {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px 15px;
+    overflow: hidden;
+    background: radial-gradient(
+        circle,#572080,#16002e 65%,#05000e
+    );
+}
+
+#universePage h1 {
+    color: #ffd5ff;
+    font-size: clamp(25px,5vw,40px);
+    text-shadow: 0 0 20px #d58cff;
+}
+
+#universePage p {
+    margin: 15px;
+}
+
+.universe {
+    position: relative;
+    width: min(90vw,480px);
+    height: min(90vw,480px);
+    border: 1px solid #c48bff66;
+    border-radius: 50%;
+    margin: 25px 0;
+    background: radial-gradient(
+        circle,#5a268944,transparent 70%
+    );
+    box-shadow: 0 0 60px #a74aff55;
+}
+
+.star {
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    padding: 5px;
+    border-radius: 50%;
+    background: transparent;
+    font-size: 35px;
+    filter: drop-shadow(0 0 15px gold);
+    animation: twinkle 1.5s infinite alternate;
+}
+
+.star small {
+    display: block;
+    font-size: 12px;
+}
+
+.star1 {
+    top: 8%;
+    left: 40%;
+}
+
+.star2 {
+    top: 27%;
+    right: 8%;
+}
+
+.star3 {
+    bottom: 20%;
+    right: 15%;
+}
+
+.star4 {
+    bottom: 8%;
+    left: 35%;
+}
+
+.star5 {
+    bottom: 27%;
+    left: 8%;
+}
+
+.star6 {
+    top: 27%;
+    left: 8%;
+}
+
+.tap-text {
+    color: #ffe2ff;
+    animation: glow 2s infinite alternate;
+}
+
+
+/* STAR CONTENT PAGE */
+
+#surprisePage {
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    background: linear-gradient(
+        135deg,#16002e,#522071,#19002e
+    );
+}
+
+.surprise-card {
+    width: 100%;
+    max-width: 750px;
+    padding: 30px 20px;
+    text-align: center;
+    border: 1px solid #e8aaff77;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.10);
+    box-shadow: 0 0 35px #b84cff44;
+    animation: zoomIn 0.7s ease;
+}
+
+.surprise-card h1 {
+    color: #ffceec;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.surprise-card p {
+    line-height: 2;
+    font-size: 17px;
+    color: #fff0ff;
+    white-space: pre-line;
+}
+
+.back-button {
+    margin-top: 30px;
+}
+
+
+/* LETTER */
+
+.letter {
+    background: #fff0d9;
+    color: #74321b;
+    padding: 25px;
+    border-radius: 15px;
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    color: #bb347d;
+    margin-bottom: 20px;
+}
+
+.letter p {
+    color: #74321b;
+    text-align: left;
+}
+
+
+/* PHOTO GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border: 7px solid white;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px #0005;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.gift {
+    font-size: 90px;
+    cursor: pointer;
+    margin: 20px;
+    animation: bounce 1.5s infinite;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 8px #ff75dc;
+    }
+
+    to {
+        text-shadow: 0 0 25px #ff75dc,
+        0 0 40px #b66aff;
+    }
+}
+
+@keyframes twinkle {
+    from {
+        transform: scale(0.85);
+        opacity: 0.7;
+    }
+
+    to {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+
+/* MOBILE */
+
+@media(max-width:500px) {
+
+    .login-card {
+        padding: 25px 18px;
+    }
+
+    .login-card h1 {
+        font-size: 25px;
+    }
+
+    .star {
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+    }
+
+    .gallery img {
+        height: 160px;
+    }
+
+    .surprise-card {
+        padding: 22px 14px;
+    }
+}
